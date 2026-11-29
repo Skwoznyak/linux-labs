@@ -1,0 +1,526 @@
+Linux debian 6.12.113+deb13-arm64 #1 SMP Debian 6.12.113-1 (2026-10-15) aarch64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Thu Nov 12 14:34:51 2026 from 10.0.2.2
+lessons@debian:~$ sudo iptables -v
+[sudo] password for lessons: 
+sudo: iptables: command not found
+lessons@debian:~$ sudo iptables -L -nv
+sudo: iptables: command not found
+lessons@debian:~$ sudo apt install iptables
+Installing:                     
+  iptables
+
+Installing dependencies:
+  libip4tc2  libip6tc2  libnetfilter-conntrack3  libnfnetlink0
+
+Suggested packages:
+  firewalld
+
+Summary:
+  Upgrading: 0, Installing: 5, Removing: 0, Not Upgrading: 0
+  Download size: 447 kB
+  Space needed: 9,082 kB / 35.2 GB available
+
+Continue? [Y/n] н
+Abort.
+lessons@debian:~$ sudo apt install iptables
+Installing:                     
+  iptables
+
+Installing dependencies:
+  libip4tc2  libip6tc2  libnetfilter-conntrack3  libnfnetlink0
+
+Suggested packages:
+  firewalld
+
+Summary:
+  Upgrading: 0, Installing: 5, Removing: 0, Not Upgrading: 0
+  Download size: 447 kB
+  Space needed: 9,082 kB / 35.2 GB available
+
+Continue? [Y/n] y
+Get:1 http://deb.debian.org/debian trixie/main arm64 libip4tc2 arm64 1.8.11-2 [19.6 kB]
+Get:2 http://deb.debian.org/debian trixie/main arm64 libip6tc2 arm64 1.8.11-2 [19.8 kB]
+Get:3 http://deb.debian.org/debian trixie/main arm64 libnfnetlink0 arm64 1.0.2-3 [13.9 kB]
+Get:4 http://deb.debian.org/debian trixie/main arm64 libnetfilter-conntrack3 arm64 1.1.0-1 [39.7 kB]
+Get:5 http://deb.debian.org/debian trixie/main arm64 iptables arm64 1.8.11-2 [354 kB]
+Fetched 447 kB in 1s (564 kB/s)   
+Selecting previously unselected package libip4tc2:arm64.
+(Reading database ... 40500 files and directories currently installed.)
+Preparing to unpack .../libip4tc2_1.8.11-2_arm64.deb ...
+Unpacking libip4tc2:arm64 (1.8.11-2) ...
+Selecting previously unselected package libip6tc2:arm64.
+Preparing to unpack .../libip6tc2_1.8.11-2_arm64.deb ...
+Unpacking libip6tc2:arm64 (1.8.11-2) ...
+Selecting previously unselected package libnfnetlink0:arm64.
+Preparing to unpack .../libnfnetlink0_1.0.2-3_arm64.deb ...
+Unpacking libnfnetlink0:arm64 (1.0.2-3) ...
+Selecting previously unselected package libnetfilter-conntrack3:arm64.
+Preparing to unpack .../libnetfilter-conntrack3_1.1.0-1_arm64.deb ...
+Unpacking libnetfilter-conntrack3:arm64 (1.1.0-1) ...
+Selecting previously unselected package iptables.
+Preparing to unpack .../iptables_1.8.11-2_arm64.deb ...
+Unpacking iptables (1.8.11-2) ...
+Setting up libip4tc2:arm64 (1.8.11-2) ...
+Setting up libip6tc2:arm64 (1.8.11-2) ...
+Setting up libnfnetlink0:arm64 (1.0.2-3) ...
+Setting up libnetfilter-conntrack3:arm64 (1.1.0-1) ...
+Setting up iptables (1.8.11-2) ...
+update-alternatives: using /usr/sbin/iptables-legacy to provide /usr/sbin/iptables (iptables) in auto mode
+update-alternatives: using /usr/sbin/ip6tables-legacy to provide /usr/sbin/ip6tables (ip6tables) in auto mode
+update-alternatives: using /usr/sbin/iptables-nft to provide /usr/sbin/iptables (iptables) in auto mode
+update-alternatives: using /usr/sbin/ip6tables-nft to provide /usr/sbin/ip6tables (ip6tables) in auto mode
+update-alternatives: using /usr/sbin/arptables-nft to provide /usr/sbin/arptables (arptables) in auto mode
+update-alternatives: using /usr/sbin/ebtables-nft to provide /usr/sbin/ebtables (ebtables) in auto mode
+Processing triggers for man-db (2.13.1-1) ...
+Processing triggers for libc-bin (2.41-12+deb13u4) ...
+lessons@debian:~$ sudo iptables -L -nv
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+lessons@debian:~$ sudo iptables -nv
+iptables v1.8.11 (nf_tables): no command specified
+Try `iptables -h' or 'iptables --help' for more information.
+lessons@debian:~$ sudo iptables -L
+Chain INPUT (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain FORWARD (policy ACCEPT)
+target     prot opt source               destination         
+
+Chain OUTPUT (policy ACCEPT)
+target     prot opt source               destination         
+lessons@debian:~$ sudo iptables -L -nv
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+lessons@debian:~$ sudo iptables -t filter -L -nv
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+lessons@debian:~$ sudo ss -ntulp
+Netid State  Recv-Q Send-Q                          Local Address:Port Peer Address:PortProcess                         
+udp   UNCONN 0      0                                   10.0.2.15:68        0.0.0.0:*    users:(("dhcpcd",pid=812,fd=3))
+udp   UNCONN 0      0       [fd17:625c:f037:2:a00:27ff:fe78:b5d2]:546          [::]:*    users:(("dhcpcd",pid=993,fd=3))
+udp   UNCONN 0      0      [fd17:625c:f037:2:6c4a:5049:3db5:8825]:546          [::]:*    users:(("dhcpcd",pid=775,fd=3))
+udp   UNCONN 0      0          [fe80::c05f:feb9:c4e1:40a4]%enp0s8:546          [::]:*    users:(("dhcpcd",pid=759,fd=3))
+tcp   LISTEN 0      128                                   0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=752,fd=6))  
+tcp   LISTEN 0      128                                      [::]:22           [::]:*    users:(("sshd",pid=752,fd=7))  
+lessons@debian:~$ sudo ss -ntlp
+State      Recv-Q     Send-Q         Local Address:Port         Peer Address:Port    Process                            
+LISTEN     0          128                  0.0.0.0:22                0.0.0.0:*        users:(("sshd",pid=752,fd=6))     
+LISTEN     0          128                     [::]:22                   [::]:*        users:(("sshd",pid=752,fd=7))     
+lessons@debian:~$ ip a
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s8: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 08:00:27:78:b5:d2 brd ff:ff:ff:ff:ff:ff
+    altname enx08002778b5d2
+    inet 10.0.2.15/24 brd 10.0.2.255 scope global dynamic noprefixroute enp0s8
+       valid_lft 85976sec preferred_lft 75176sec
+    inet6 fd17:625c:f037:2:a00:27ff:fe78:b5d2/64 scope global dynamic mngtmpaddr proto kernel_ra 
+       valid_lft 86213sec preferred_lft 14213sec
+    inet6 fd17:625c:f037:2:6c4a:5049:3db5:8825/64 scope global dynamic mngtmpaddr noprefixroute 
+       valid_lft 86213sec preferred_lft 14213sec
+    inet6 fe80::c05f:feb9:c4e1:40a4/64 scope link 
+       valid_lft forever preferred_lft forever
+lessons@debian:~$ sudo su
+root@debian:/home/lessons# iptables -A INPUT -p tcp --drop=2222 -j ACCEPT
+iptables v1.8.11 (nf_tables): unknown option "--drop=2222"
+Try `iptables -h' or 'iptables --help' for more information.
+root@debian:/home/lessons# iptables -A INPUT -p tcp --dport=2222 -j ACCEPT
+root@debian:/home/lessons# iptables -L -nv
+Chain INPUT (policy ACCEPT 820 packets, 47560 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:2222
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+root@debian:/home/lessons# iptables -A INPUT -i lo -j ACCEPT
+root@debian:/home/lessons# iptables -A INPUT -p icmp -j ACCEPT
+root@debian:/home/lessons# iptables -A INPUT -p tcp --dport=80 -j ACCEPT
+root@debian:/home/lessons# iptables -A INPUT -p tcp --dport=443 -j ACCEPT
+root@debian:/home/lessons# apt install nginx
+Installing:                     
+  nginx
+
+Installing dependencies:
+  nginx-common
+
+Suggested packages:
+  fcgiwrap  nginx-doc  ssl-cert
+
+Summary:
+  Upgrading: 0, Installing: 2, Removing: 0, Not Upgrading: 0
+  Download size: 685 kB
+  Space needed: 1,955 kB / 35.2 GB available
+
+Continue? [Y/n] y
+Err:1 http://security.debian.org/debian-security trixie-security/main arm64 nginx-common all 1.26.3-3+deb13u10
+  404  Not Found [IP: 240.0.0.121 80]
+Err:2 http://security.debian.org/debian-security trixie-security/main arm64 nginx arm64 1.26.3-3+deb13u10
+  404  Not Found [IP: 240.0.0.121 80]
+Error: Failed to fetch http://security.debian.org/debian-security/pool/updates/main/n/nginx/nginx-common_1.26.3-3%2bdeb13u10_all.deb  404  Not Found [IP: 240.0.0.121 80]
+Error: Failed to fetch http://security.debian.org/debian-security/pool/updates/main/n/nginx/nginx_1.26.3-3%2bdeb13u10_arm64.deb  404  Not Found [IP: 240.0.0.121 80]
+Error: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+root@debian:/home/lessons# apt install nginx --fix-missing
+Installing:                     
+  nginx
+
+Installing dependencies:
+  nginx-common
+
+Suggested packages:
+  fcgiwrap  nginx-doc  ssl-cert
+
+Summary:
+  Upgrading: 0, Installing: 2, Removing: 0, Not Upgrading: 0
+  Download size: 685 kB
+  Space needed: 1,955 kB / 35.2 GB available
+
+Continue? [Y/n] y
+Err:1 http://security.debian.org/debian-security trixie-security/main arm64 nginx-common all 1.26.3-3+deb13u10
+  404  Not Found [IP: 240.0.0.121 80]
+Err:2 http://security.debian.org/debian-security trixie-security/main arm64 nginx arm64 1.26.3-3+deb13u10
+  404  Not Found [IP: 240.0.0.121 80]
+Error: Failed to fetch http://security.debian.org/debian-security/pool/updates/main/n/nginx/nginx-common_1.26.3-3%2bdeb13u10_all.deb  404  Not Found [IP: 240.0.0.121 80]
+Error: Failed to fetch http://security.debian.org/debian-security/pool/updates/main/n/nginx/nginx_1.26.3-3%2bdeb13u10_arm64.deb  404  Not Found [IP: 240.0.0.121 80]
+Error: Internal Error, ordering was unable to handle the media swap
+root@debian:/home/lessons# apt update
+Get:1 http://security.debian.org/debian-security trixie-security InRelease [43.4 kB]
+Get:2 http://deb.debian.org/debian trixie InRelease [140 kB]
+Get:3 http://security.debian.org/debian-security trixie-security/main Sources [270 kB]
+Get:4 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+Get:5 http://security.debian.org/debian-security trixie-security/main arm64 Packages [312 kB]
+Get:6 http://deb.debian.org/debian trixie/main Sources [10.5 MB]
+Get:7 http://security.debian.org/debian-security trixie-security/main Translation-en [188 kB]
+Get:8 http://deb.debian.org/debian trixie/main arm64 Packages [9,615 kB]                    
+Get:9 http://deb.debian.org/debian trixie/main Translation-en [6,486 kB]
+Get:10 http://deb.debian.org/debian trixie-updates/main Sources.diff/Index [8,361 B]
+Get:11 http://deb.debian.org/debian trixie-updates/main arm64 Packages.diff/Index [8,361 B]
+Get:12 http://deb.debian.org/debian trixie-updates/main Translation-en.diff/Index [7,239 B]
+Get:13 http://deb.debian.org/debian trixie-updates/main Sources T-2026-11-05-1401.10-F-2026-10-30-1402.07.pdiff [278 B]
+Get:14 http://deb.debian.org/debian trixie-updates/main arm64 Packages T-2026-11-05-1401.10-F-2026-10-30-1402.07.pdiff [251 B]
+Get:13 http://deb.debian.org/debian trixie-updates/main Sources T-2026-11-05-1401.10-F-2026-10-30-1402.07.pdiff [278 B]
+Get:14 http://deb.debian.org/debian trixie-updates/main arm64 Packages T-2026-11-05-1401.10-F-2026-10-30-1402.07.pdiff [251 B]
+Get:15 http://deb.debian.org/debian trixie-updates/main Translation-en T-2026-10-30-1402.07-F-2026-10-30-1402.07.pdiff [345 B]
+Get:15 http://deb.debian.org/debian trixie-updates/main Translation-en T-2026-10-30-1402.07-F-2026-10-30-1402.07.pdiff [345 B]
+Get:16 http://deb.debian.org/debian trixie-updates/main Sources [1,400 B]
+Get:17 http://deb.debian.org/debian trixie-updates/main arm64 Packages [1,108 B]
+Fetched 27.7 MB in 3s (8,541 kB/s)
+40 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Notice: Repository 'http://deb.debian.org/debian trixie InRelease' changed its 'Version' value from '13.7' to '13.8'
+root@debian:/home/lessons# apt install nginx
+Installing:                     
+  nginx
+
+Installing dependencies:
+  nginx-common
+
+Suggested packages:
+  fcgiwrap  nginx-doc  ssl-cert
+
+Summary:
+  Upgrading: 0, Installing: 2, Removing: 0, Not Upgrading: 40
+  Download size: 685 kB
+  Space needed: 1,955 kB / 35.2 GB available
+
+Continue? [Y/n] y
+Get:1 http://security.debian.org/debian-security trixie-security/main arm64 nginx-common all 1.26.3-3+deb13u11 [112 kB]
+Get:2 http://security.debian.org/debian-security trixie-security/main arm64 nginx arm64 1.26.3-3+deb13u11 [573 kB]
+Fetched 685 kB in 1s (849 kB/s)
+Preconfiguring packages ...
+Selecting previously unselected package nginx-common.
+(Reading database ... 40725 files and directories currently installed.)
+Preparing to unpack .../nginx-common_1.26.3-3+deb13u11_all.deb ...
+Unpacking nginx-common (1.26.3-3+deb13u11) ...
+Selecting previously unselected package nginx.
+Preparing to unpack .../nginx_1.26.3-3+deb13u11_arm64.deb ...
+Unpacking nginx (1.26.3-3+deb13u11) ...
+Setting up nginx-common (1.26.3-3+deb13u11) ...
+Created symlink '/etc/systemd/system/multi-user.target.wants/nginx.service' → '/usr/lib/systemd/system/nginx.service'.
+Setting up nginx (1.26.3-3+deb13u11) ...
+Upgrading binary: nginx.
+Processing triggers for man-db (2.13.1-1) ...
+root@debian:/home/lessons# systemctl start nginx
+root@debian:/home/lessons# systemctl status nginx
+● nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-11-28 11:56:09 EST; 1min 52s ago
+ Invocation: c8f1721f011746b39ffaae30e65cdffc
+       Docs: man:nginx(8)
+    Process: 1246 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
+    Process: 1248 ExecStart=/usr/sbin/nginx -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
+   Main PID: 1276 (nginx)
+      Tasks: 3 (limit: 4579)
+     Memory: 3M (peak: 6.8M)
+        CPU: 15ms
+     CGroup: /system.slice/nginx.service
+             ├─1276 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"
+             ├─1278 "nginx: worker process"
+             └─1279 "nginx: worker process"
+
+Nov 28 11:56:09 debian systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Nov 28 11:56:09 debian systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+root@debian:/home/lessons# iptables -L -nv
+Chain INPUT (policy ACCEPT 34534 packets, 30M bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:2222
+    0     0 ACCEPT     all  --  lo     *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     icmp --  *      *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:80
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:443
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+root@debian:/home/lessons# curl 127.0.0.1:80
+bash: curl: command not found
+root@debian:/home/lessons# apt install curl
+Installing:                     
+  curl
+
+Installing dependencies:
+  libcurl4t64
+
+Summary:
+  Upgrading: 0, Installing: 2, Removing: 0, Not Upgrading: 40
+  Download size: 624 kB
+  Space needed: 1,556 kB / 35.2 GB available
+
+Continue? [Y/n] y
+Get:1 http://deb.debian.org/debian trixie/main arm64 libcurl4t64 arm64 8.14.1-2+deb13u7 [361 kB]
+Get:2 http://deb.debian.org/debian trixie/main arm64 curl arm64 8.14.1-2+deb13u7 [263 kB]
+Fetched 624 kB in 1s (914 kB/s)
+Selecting previously unselected package libcurl4t64:arm64.
+(Reading database ... 40777 files and directories currently installed.)
+Preparing to unpack .../libcurl4t64_8.14.1-2+deb13u7_arm64.deb ...
+Unpacking libcurl4t64:arm64 (8.14.1-2+deb13u7) ...
+Selecting previously unselected package curl.
+Preparing to unpack .../curl_8.14.1-2+deb13u7_arm64.deb ...
+Unpacking curl (8.14.1-2+deb13u7) ...
+Setting up libcurl4t64:arm64 (8.14.1-2+deb13u7) ...
+Setting up curl (8.14.1-2+deb13u7) ...
+Processing triggers for man-db (2.13.1-1) ...
+Processing triggers for libc-bin (2.41-12+deb13u4) ...
+root@debian:/home/lessons# curl 127.0.0.1:80
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to nginx!</title>
+<style>
+html { color-scheme: light dark; }
+body { width: 35em; margin: 0 auto;
+font-family: Tahoma, Verdana, Arial, sans-serif; }
+</style>
+</head>
+<body>
+<h1>Welcome to nginx!</h1>
+<p>If you see this page, the nginx web server is successfully installed and
+working. Further configuration is required.</p>
+
+<p>For online documentation and support please refer to
+<a href="http://nginx.org/">nginx.org</a>.<br/>
+Commercial support is available at
+<a href="http://nginx.com/">nginx.com</a>.</p>
+
+<p><em>Thank you for using nginx.</em></p>
+</body>
+</html>
+root@debian:/home/lessons# iptables -L -nv
+Chain INPUT (policy ACCEPT 38436 packets, 31M bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:2222
+   10  1455 ACCEPT     all  --  lo     *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     icmp --  *      *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:80
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:443
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+root@debian:/home/lessons# systemctl enabled nginx
+Unknown command verb 'enabled', did you mean 'enable'?
+root@debian:/home/lessons# systemctl enable nginx
+Synchronizing state of nginx.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable nginx
+root@debian:/home/lessons# systemctl status nginx
+● nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2026-11-28 11:56:09 EST; 8min ago
+ Invocation: c8f1721f011746b39ffaae30e65cdffc
+       Docs: man:nginx(8)
+   Main PID: 1276 (nginx)
+      Tasks: 3 (limit: 4579)
+     Memory: 3M (peak: 6.8M)
+        CPU: 15ms
+     CGroup: /system.slice/nginx.service
+             ├─1276 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"
+             ├─1278 "nginx: worker process"
+             └─1279 "nginx: worker process"
+
+Nov 28 11:56:09 debian systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Nov 28 11:56:09 debian systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+root@debian:/home/lessons# iptables -A INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
+root@debian:/home/lessons# iptables -L -nv
+Chain INPUT (policy ACCEPT 44015 packets, 31M bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:2222
+   10  1455 ACCEPT     all  --  lo     *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     icmp --  *      *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:80
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:443
+  774 45084 ACCEPT     all  --  *      *       0.0.0.0/0            0.0.0.0/0            state RELATED,ESTABLISHED
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+root@debian:/home/lessons# iptables -P INPUT DROP
+root@debian:/home/lessons# iptables -L -nv
+Chain INPUT (policy DROP 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:2222
+   10  1455 ACCEPT     all  --  lo     *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     icmp --  *      *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:80
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:443
+ 2195  127K ACCEPT     all  --  *      *       0.0.0.0/0            0.0.0.0/0            state RELATED,ESTABLISHED
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+root@debian:/home/lessons# iptables-save > ./iptables.rules
+root@debian:/home/lessons# cat iptables.rules 
+# Generated by iptables-save v1.8.11 (nf_tables) on Sat Nov 28 13:00:55 2026
+*filter
+:INPUT DROP [0:0]
+:FORWARD ACCEPT [0:0]
+:OUTPUT ACCEPT [0:0]
+-A INPUT -p tcp -m tcp --dport 2222 -j ACCEPT
+-A INPUT -i lo -j ACCEPT
+-A INPUT -p icmp -j ACCEPT
+-A INPUT -p tcp -m tcp --dport 80 -j ACCEPT
+-A INPUT -p tcp -m tcp --dport 443 -j ACCEPT
+-A INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT
+COMMIT
+# Completed on Sat Nov 28 13:00:55 2026
+root@debian:/home/lessons# apt install iptables-persistent netfilter-persistent
+Installing:                     
+  iptables-persistent  netfilter-persistent
+
+Summary:
+  Upgrading: 0, Installing: 2, Removing: 0, Not Upgrading: 40
+  Download size: 18.5 kB
+  Space needed: 96.3 kB / 35.2 GB available
+
+Get:1 http://deb.debian.org/debian trixie/main arm64 netfilter-persistent all 1.0.23 [7,948 B]
+Get:2 http://deb.debian.org/debian trixie/main arm64 iptables-persistent all 1.0.23 [10.5 kB]
+Fetched 18.5 kB in 0s (52.3 kB/s)         
+Preconfiguring packages ...
+Selecting previously unselected package netfilter-persistent.
+(Reading database ... 40796 files and directories currently installed.)
+Preparing to unpack .../netfilter-persistent_1.0.23_all.deb ...
+Unpacking netfilter-persistent (1.0.23) ...
+Selecting previously unselected package iptables-persistent.
+Preparing to unpack .../iptables-persistent_1.0.23_all.deb ...
+Unpacking iptables-persistent (1.0.23) ...
+Setting up netfilter-persistent (1.0.23) ...
+Created symlink '/etc/systemd/system/iptables.service' → '/usr/lib/systemd/system/netfilter-persistent.service'.
+Created symlink '/etc/systemd/system/ip6tables.service' → '/usr/lib/systemd/system/netfilter-persistent.service'.
+Created symlink '/etc/systemd/system/multi-user.target.wants/netfilter-persistent.service' → '/usr/lib/systemd/system/netfilter-persistent.service'.
+Setting up iptables-persistent (1.0.23) ...
+Processing triggers for man-db (2.13.1-1) ...
+root@debian:/home/lessons# cd /etc/iptables/
+root@debian:/etc/iptables# ls -la
+total 12
+drwxr-xr-x  2 root root 4096 Nov 28 13:05 .
+drwxr-xr-x 73 root root 4096 Nov 28 13:05 ..
+-rw-r--r--  1 root root  436 Nov 28 13:05 rules.v4
+-rw-r--r--  1 root root    0 Nov 28 13:05 rules.v6
+root@debian:/etc/iptables# cat rules.v4
+# Generated by iptables-save v1.8.11 (nf_tables) on Sat Nov 28 13:05:30 2026
+*filter
+:INPUT DROP [0:0]
+:FORWARD ACCEPT [0:0]
+:OUTPUT ACCEPT [0:0]
+-A INPUT -p tcp -m tcp --dport 2222 -j ACCEPT
+-A INPUT -i lo -j ACCEPT
+-A INPUT -p icmp -j ACCEPT
+-A INPUT -p tcp -m tcp --dport 80 -j ACCEPT
+-A INPUT -p tcp -m tcp --dport 443 -j ACCEPT
+-A INPUT -m state --state RELATED,ESTABLISHED -j ACCEPT
+COMMIT
+# Completed on Sat Nov 28 13:05:30 2026
+root@debian:/etc/iptables# iptables -A INPUT -i ^C
+root@debian:/etc/iptables# ip a
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: enp0s8: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 08:00:27:78:b5:d2 brd ff:ff:ff:ff:ff:ff
+    altname enx08002778b5d2
+    inet 10.0.2.15/24 brd 10.0.2.255 scope global dynamic noprefixroute enp0s8
+       valid_lft 80971sec preferred_lft 70171sec
+    inet6 fd17:625c:f037:2:a00:27ff:fe78:b5d2/64 scope global dynamic mngtmpaddr proto kernel_ra 
+       valid_lft 86046sec preferred_lft 14046sec
+    inet6 fd17:625c:f037:2:6c4a:5049:3db5:8825/64 scope global dynamic mngtmpaddr noprefixroute 
+       valid_lft 86046sec preferred_lft 14046sec
+    inet6 fe80::c05f:feb9:c4e1:40a4/64 scope link 
+       valid_lft forever preferred_lft forever
+root@debian:/etc/iptables# iptables -A INPUT -i enp0s8 -p TCP --dport 2222 -j ACCEPT
+root@debian:/etc/iptables# iptables -L -nv
+Chain INPUT (policy DROP 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:2222
+   10  1455 ACCEPT     all  --  lo     *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     icmp --  *      *       0.0.0.0/0            0.0.0.0/0           
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:80
+    0     0 ACCEPT     tcp  --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:443
+15101  895K ACCEPT     all  --  *      *       0.0.0.0/0            0.0.0.0/0            state RELATED,ESTABLISHED
+    0     0 ACCEPT     tcp  --  enp0s8 *       0.0.0.0/0            0.0.0.0/0            tcp dpt:2222
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+root@debian:/etc/iptables# 

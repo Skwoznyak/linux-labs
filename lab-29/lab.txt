@@ -1,0 +1,154 @@
+lessons@debian:/etc/postgresql/17/main$ sudo -u postres psql
+sudo: unknown user postres
+sudo: error initializing audit plugin sudoers_audit
+lessons@debian:/etc/postgresql/17/main$ sudo -u postgres psql
+psql (17.11 (Debian 17.11-0+deb13u1))
+Type "help" for help.
+
+postgres=# CREATE DATABASE superheroes;
+CREATE DATABASE
+postgres=# CREATE USER nikFury WITH PASSWORD 'qwerty';
+CREATE ROLE
+postgres=# GRANT ALL PRIVILEGES ON DATABASE superheroes TO nikFury;
+GRANT
+postgres=# \q
+lessons@debian:/etc/postgresql/17/main$ psql --username nikFury --password --host localhost superheroes
+Password: 
+psql: error: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "nikFury"
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "nikFury"
+lessons@debian:/etc/postgresql/17/main$ psql --username nikFury --password --host localhost superheroes
+Password: 
+psql: error: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "nikFury"
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "nikFury"
+lessons@debian:/etc/postgresql/17/main$ psql --username nikFury --password --host localhost superheroes
+Password: 
+psql: error: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "nikFury"
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "nikFury"
+lessons@debian:/etc/postgresql/17/main$ psql --username nikfury --password --host localhost superheroes
+Password: 
+psql (17.11 (Debian 17.11-0+deb13u1))
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, compression: off, ALPN: postgresql)
+Type "help" for help.
+
+superheroes=> \conninfo
+You are connected to database "superheroes" as user "nikfury" on host "localhost" (address "::1") at port "5432".
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, compression: off, ALPN: postgresql)
+superheroes=> CREATE TABLE herolist (Id SERIAL PRIMARY KEY, Name CHARACTER VARYING(20), Surname CHARACTER VARYING(20), Age INTEGER);
+ERROR:  permission denied for schema public
+LINE 1: CREATE TABLE herolist (Id SERIAL PRIMARY KEY, Name CHARACTER...
+                     ^
+superheroes=> \
+invalid command \
+Try \? for help.
+superheroes=> \q
+lessons@debian:/etc/postgresql/17/main$ sudo psql --username nikfury --password --host localhost superheroes
+[sudo] password for lessons: 
+Sorry, try again.
+[sudo] password for lessons: 
+Password: 
+psql: error: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "nikfury"
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "nikfury"
+lessons@debian:/etc/postgresql/17/main$ sudo psql --username nikfury --password --host localhost superheroes
+Password: 
+psql: error: connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "nikfury"
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  password authentication failed for user "nikfury"
+lessons@debian:/etc/postgresql/17/main$ sudo psql --username nikfury --password --host localhost superheroes
+Password: 
+psql (17.11 (Debian 17.11-0+deb13u1))
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, compression: off, ALPN: postgresql)
+Type "help" for help.
+
+superheroes=> CREATE TABLE herolist (Id SERIAL PRIMARY KEY, Name CHARACTER VARYING(20), Surname CHARACTER VARYING(20), Age INTEGER);
+ERROR:  permission denied for schema public
+LINE 1: CREATE TABLE herolist (Id SERIAL PRIMARY KEY, Name CHARACTER...
+                     ^
+superheroes=> \q
+lessons@debian:/etc/postgresql/17/main$ sudo -u postgres psql
+psql (17.11 (Debian 17.11-0+deb13u1))
+Type "help" for help.
+
+postgres=# \du
+                             List of roles
+ Role name |                         Attributes                         
+-----------+------------------------------------------------------------
+ nikfury   | 
+ postgres  | Superuser, Create role, Create DB, Replication, Bypass RLS
+
+postgres=# GRANT ALL PRIVILEGES ON DATury;
+ERROR:  syntax error at or near ";"
+LINE 1: GRANT ALL PRIVILEGES ON DATury;
+                                      ^
+postgres=# REVOKE ALL PRIVILEGES ON DATABASE superheroes FROM nikfury;
+REVOKE
+postgres=# DROP USER nikfury;
+DROP ROLE
+postgres=# CREATE USER admin_hero WITH PASSWORD 'qwerty';
+CREATE ROLE
+postgres=# GRANT ALL PRIVILEGES ON DATABASE superheroes TO admin_hero;
+GRANT
+postgres=# \q
+lessons@debian:/etc/postgresql/17/main$ sudo psql --username admin_hero --password --host localhost superheroes
+Password: 
+psql (17.11 (Debian 17.11-0+deb13u1))
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, compression: off, ALPN: postgresql)
+Type "help" for help.
+
+superheroes=> CREATE TABLE herolist (Id SERIAL PRIMARY KEY, Name CHARACTER VARYING(20), Surname CHARACTER VARYING(20), Age INTEGER);
+ERROR:  permission denied for schema public
+LINE 1: CREATE TABLE herolist (Id SERIAL PRIMARY KEY, Name CHARACTER...
+                     ^
+superheroes=> \q
+lessons@debian:/etc/postgresql/17/main$ sudo -u postgres psql
+psql (17.11 (Debian 17.11-0+deb13u1))
+Type "help" for help.
+
+postgres=# GRANT ALL PRIVILEGES ON SCHEMA public TO admin_hero;
+GRANT
+postgres=# \q
+lessons@debian:/etc/postgresql/17/main$ sudo psql --username admin_hero --password --host localhost superheroes
+Password: 
+psql (17.11 (Debian 17.11-0+deb13u1))
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, compression: off, ALPN: postgresql)
+Type "help" for help.
+
+superheroes=> CREATE TABLE herolist (Id SERIAL PRIMARY KEY, Name CHARACTER VARYING(20), Surname CHARACTER VARYING(20), Age INTEGER);
+ERROR:  permission denied for schema public
+LINE 1: CREATE TABLE herolist (Id SERIAL PRIMARY KEY, Name CHARACTER...
+                     ^
+superheroes=> \q
+lessons@debian:/etc/postgresql/17/main$ sudo -u postgres psql -d superheroes
+psql (17.11 (Debian 17.11-0+deb13u1))
+Type "help" for help.
+
+superheroes=# GRANT ALL ON SCHEMA public TO admin_hero;
+GRANT
+superheroes=# \q
+lessons@debian:/etc/postgresql/17/main$ sudo psql --username admin_hero --password --host localhost superheroes
+Password: 
+psql (17.11 (Debian 17.11-0+deb13u1))
+SSL connection (protocol: TLSv1.3, cipher: TLS_AES_256_GCM_SHA384, compression: off, ALPN: postgresql)
+Type "help" for help.
+
+superheroes=> CREATE TABLE herolist (Id SERIAL PRIMARY KEY, Name CHARACTER VARYING(20), Surname CHARACTER VARYING(20), Age INTEGER);
+CREATE TABLE
+superheroes=> INSERT INTO herolist VALUES(1, 'Piter', 'Parker', 22);
+INSERT 0 1
+superheroes=> insert into herolist values(2, 'Tony', 'Stark', 43);
+INSERT 0 1
+superheroes=> select * from herolist
+superheroes-> ;
+ id | name  | surname | age 
+----+-------+---------+-----
+  1 | Piter | Parker  |  22
+  2 | Tony  | Stark   |  43
+(2 rows)
+
+superheroes=> select name, age from herolist;
+ name  | age 
+-------+-----
+ Piter |  22
+ Tony  |  43
+(2 rows)
+
+superheroes=> \q
+lessons@debian:/etc/postgresql/17/main$

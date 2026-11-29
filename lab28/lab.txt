@@ -1,0 +1,1374 @@
+  kirill  ~                                                                                                         
+❯ ssh -p 2222 lessons@127.0.0.1
+lessons@127.0.0.1's password: 
+Linux debian 6.12.113+deb13-arm64 #1 SMP Debian 6.12.113-1 (2026-10-15) aarch64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Thu Nov 12 14:16:32 2026 from 10.0.2.2
+lessons@debian:~$ sudo apt install postgresql
+[sudo] password for lessons: 
+Installing:                     
+  postgresql
+
+Installing dependencies:
+  libcommon-sense-perl  libio-pty-perl   libpq5                    libz3-4                   postgresql-common-dev
+  libgcrypt20           libipc-run-perl  libsensors-config         postgresql-17             ssl-cert
+  libgpg-error-l10n     libjson-perl     libsensors5               postgresql-client-17      sysstat
+  libgpg-error0         libjson-xs-perl  libtypes-serialiser-perl  postgresql-client-common
+  libicu76              libllvm19        libxslt1.1                postgresql-common
+
+Suggested packages:
+  rng-tools  lm-sensors  postgresql-doc  postgresql-doc-17  isag
+
+Summary:
+  Upgrading: 0, Installing: 24, Removing: 0, Not Upgrading: 0
+  Download size: 61.2 MB
+  Space needed: 271 MB / 35.2 GB available
+
+Continue? [Y/n] y
+Get:1 http://deb.debian.org/debian trixie/main arm64 libjson-perl all 4.10000-1 [87.5 kB]
+Get:2 http://deb.debian.org/debian trixie/main arm64 postgresql-client-common all 278 [47.1 kB]
+Get:3 http://deb.debian.org/debian trixie/main arm64 libio-pty-perl arm64 1:1.20-1+b3 [34.0 kB]
+Get:4 http://deb.debian.org/debian trixie/main arm64 libipc-run-perl all 20231003.0-2 [101 kB]
+Get:5 http://deb.debian.org/debian trixie/main arm64 postgresql-common-dev all 278 [72.4 kB]
+Get:6 http://deb.debian.org/debian trixie/main arm64 ssl-cert all 1.1.3 [16.8 kB]
+Get:7 http://deb.debian.org/debian trixie/main arm64 postgresql-common all 278 [112 kB]
+Get:8 http://deb.debian.org/debian trixie/main arm64 libcommon-sense-perl arm64 3.75-3+b5 [22.9 kB]
+Get:9 http://deb.debian.org/debian trixie/main arm64 libgpg-error0 arm64 1.51-4 [78.5 kB]
+Get:10 http://deb.debian.org/debian trixie/main arm64 libgcrypt20 arm64 1.11.0-7+deb13u1 [741 kB]
+Get:11 http://deb.debian.org/debian trixie/main arm64 libgpg-error-l10n all 1.51-4 [114 kB]
+Get:12 http://deb.debian.org/debian trixie/main arm64 libicu76 arm64 76.1-4 [9,524 kB]
+Get:13 http://deb.debian.org/debian trixie/main arm64 libtypes-serialiser-perl all 1.01-1 [12.2 kB]                    
+Get:14 http://deb.debian.org/debian trixie/main arm64 libjson-xs-perl arm64 4.040-1~deb13u1 [89.4 kB]                  
+Get:15 http://deb.debian.org/debian trixie/main arm64 libz3-4 arm64 4.13.3-1 [7,507 kB]                                
+Get:16 http://deb.debian.org/debian trixie/main arm64 libllvm19 arm64 1:19.1.7-3+b1 [23.3 MB]                          
+Get:17 http://deb.debian.org/debian trixie/main arm64 libpq5 arm64 17.11-0+deb13u1 [230 kB]                            
+Get:18 http://deb.debian.org/debian trixie/main arm64 libsensors-config all 1:3.6.2-2 [16.2 kB]                        
+Get:19 http://deb.debian.org/debian trixie/main arm64 libsensors5 arm64 1:3.6.2-2 [36.4 kB]                            
+Get:20 http://deb.debian.org/debian trixie/main arm64 libxslt1.1 arm64 1.1.35-1.2+deb13u3 [222 kB]                     
+Get:21 http://deb.debian.org/debian trixie/main arm64 postgresql-client-17 arm64 17.11-0+deb13u1 [2,019 kB]            
+Get:22 http://deb.debian.org/debian trixie/main arm64 postgresql-17 arm64 17.11-0+deb13u1 [16.2 MB]                    
+Get:23 http://deb.debian.org/debian trixie/main arm64 postgresql all 17+278 [16.7 kB]                                  
+Get:24 http://deb.debian.org/debian trixie/main arm64 sysstat arm64 12.7.5-2+b2 [597 kB]                               
+Fetched 61.2 MB in 38s (1,606 kB/s)                                                                                    
+Preconfiguring packages ...
+/var/cache/debconf/tmp.ci/postgresql.config.DGKuvN: 12: pg_lsclusters: not found
+Selecting previously unselected package libjson-perl.
+(Reading database ... 40514 files and directories currently installed.)
+Preparing to unpack .../00-libjson-perl_4.10000-1_all.deb ...
+Unpacking libjson-perl (4.10000-1) ...
+Selecting previously unselected package postgresql-client-common.
+Preparing to unpack .../01-postgresql-client-common_278_all.deb ...
+Unpacking postgresql-client-common (278) ...
+Selecting previously unselected package libio-pty-perl.
+Preparing to unpack .../02-libio-pty-perl_1%3a1.20-1+b3_arm64.deb ...
+Unpacking libio-pty-perl (1:1.20-1+b3) ...
+Selecting previously unselected package libipc-run-perl.
+Preparing to unpack .../03-libipc-run-perl_20231003.0-2_all.deb ...
+Unpacking libipc-run-perl (20231003.0-2) ...
+Selecting previously unselected package postgresql-common-dev.
+Preparing to unpack .../04-postgresql-common-dev_278_all.deb ...
+Unpacking postgresql-common-dev (278) ...
+Selecting previously unselected package ssl-cert.
+Preparing to unpack .../05-ssl-cert_1.1.3_all.deb ...
+Unpacking ssl-cert (1.1.3) ...
+Selecting previously unselected package postgresql-common.
+Preparing to unpack .../06-postgresql-common_278_all.deb ...
+Adding 'diversion of /usr/bin/pg_config to /usr/bin/pg_config.libpq-dev by postgresql-common'
+Unpacking postgresql-common (278) ...
+Selecting previously unselected package libcommon-sense-perl:arm64.
+Preparing to unpack .../07-libcommon-sense-perl_3.75-3+b5_arm64.deb ...
+Unpacking libcommon-sense-perl:arm64 (3.75-3+b5) ...
+Selecting previously unselected package libgpg-error0:arm64.
+Preparing to unpack .../08-libgpg-error0_1.51-4_arm64.deb ...
+Unpacking libgpg-error0:arm64 (1.51-4) ...
+Selecting previously unselected package libgcrypt20:arm64.
+Preparing to unpack .../09-libgcrypt20_1.11.0-7+deb13u1_arm64.deb ...
+Unpacking libgcrypt20:arm64 (1.11.0-7+deb13u1) ...
+Selecting previously unselected package libgpg-error-l10n.
+Preparing to unpack .../10-libgpg-error-l10n_1.51-4_all.deb ...
+Unpacking libgpg-error-l10n (1.51-4) ...
+Selecting previously unselected package libicu76:arm64.
+Preparing to unpack .../11-libicu76_76.1-4_arm64.deb ...
+Unpacking libicu76:arm64 (76.1-4) ...
+Selecting previously unselected package libtypes-serialiser-perl.
+Preparing to unpack .../12-libtypes-serialiser-perl_1.01-1_all.deb ...
+Unpacking libtypes-serialiser-perl (1.01-1) ...
+Selecting previously unselected package libjson-xs-perl.
+Preparing to unpack .../13-libjson-xs-perl_4.040-1~deb13u1_arm64.deb ...
+Unpacking libjson-xs-perl (4.040-1~deb13u1) ...
+Selecting previously unselected package libz3-4:arm64.
+Preparing to unpack .../14-libz3-4_4.13.3-1_arm64.deb ...
+Unpacking libz3-4:arm64 (4.13.3-1) ...
+Selecting previously unselected package libllvm19:arm64.
+Preparing to unpack .../15-libllvm19_1%3a19.1.7-3+b1_arm64.deb ...
+Unpacking libllvm19:arm64 (1:19.1.7-3+b1) ...
+Selecting previously unselected package libpq5:arm64.
+Preparing to unpack .../16-libpq5_17.11-0+deb13u1_arm64.deb ...
+Unpacking libpq5:arm64 (17.11-0+deb13u1) ...
+Selecting previously unselected package libsensors-config.
+Preparing to unpack .../17-libsensors-config_1%3a3.6.2-2_all.deb ...
+Unpacking libsensors-config (1:3.6.2-2) ...
+Selecting previously unselected package libsensors5:arm64.
+Preparing to unpack .../18-libsensors5_1%3a3.6.2-2_arm64.deb ...
+Unpacking libsensors5:arm64 (1:3.6.2-2) ...
+Selecting previously unselected package libxslt1.1:arm64.
+Preparing to unpack .../19-libxslt1.1_1.1.35-1.2+deb13u3_arm64.deb ...
+Unpacking libxslt1.1:arm64 (1.1.35-1.2+deb13u3) ...
+Selecting previously unselected package postgresql-client-17.
+Preparing to unpack .../20-postgresql-client-17_17.11-0+deb13u1_arm64.deb ...
+Unpacking postgresql-client-17 (17.11-0+deb13u1) ...
+Selecting previously unselected package postgresql-17.
+Preparing to unpack .../21-postgresql-17_17.11-0+deb13u1_arm64.deb ...
+Unpacking postgresql-17 (17.11-0+deb13u1) ...
+Selecting previously unselected package postgresql.
+Preparing to unpack .../22-postgresql_17+278_all.deb ...
+Unpacking postgresql (17+278) ...
+Selecting previously unselected package sysstat.
+Preparing to unpack .../23-sysstat_12.7.5-2+b2_arm64.deb ...
+Unpacking sysstat (12.7.5-2+b2) ...
+Setting up postgresql-client-common (278) ...
+Setting up libgpg-error0:arm64 (1.51-4) ...
+Setting up libio-pty-perl (1:1.20-1+b3) ...
+Setting up libsensors-config (1:3.6.2-2) ...
+Setting up libpq5:arm64 (17.11-0+deb13u1) ...
+Setting up libcommon-sense-perl:arm64 (3.75-3+b5) ...
+Setting up libgcrypt20:arm64 (1.11.0-7+deb13u1) ...
+Setting up libz3-4:arm64 (4.13.3-1) ...
+Setting up ssl-cert (1.1.3) ...
+Setting up libipc-run-perl (20231003.0-2) ...
+Setting up libsensors5:arm64 (1:3.6.2-2) ...
+Setting up libtypes-serialiser-perl (1.01-1) ...
+Setting up libjson-perl (4.10000-1) ...
+Setting up libxslt1.1:arm64 (1.1.35-1.2+deb13u3) ...
+Setting up libicu76:arm64 (76.1-4) ...
+Setting up libgpg-error-l10n (1.51-4) ...
+Setting up sysstat (12.7.5-2+b2) ...
+Creating config file /etc/default/sysstat with new version
+update-alternatives: using /usr/bin/sar.sysstat to provide /usr/bin/sar (sar) in auto mode
+Created symlink '/etc/systemd/system/sysstat.service.wants/sysstat-collect.timer' → '/usr/lib/systemd/system/sysstat-collect.timer'.
+Created symlink '/etc/systemd/system/sysstat.service.wants/sysstat-rotate.timer' → '/usr/lib/systemd/system/sysstat-rotate.timer'.
+Created symlink '/etc/systemd/system/sysstat.service.wants/sysstat-summary.timer' → '/usr/lib/systemd/system/sysstat-summary.timer'.
+Created symlink '/etc/systemd/system/multi-user.target.wants/sysstat.service' → '/usr/lib/systemd/system/sysstat.service'.
+Setting up postgresql-common-dev (278) ...
+Setting up libjson-xs-perl (4.040-1~deb13u1) ...
+Setting up libllvm19:arm64 (1:19.1.7-3+b1) ...
+Setting up postgresql-client-17 (17.11-0+deb13u1) ...
+update-alternatives: using /usr/share/postgresql/17/man/man1/psql.1.gz to provide /usr/share/man/man1/psql.1.gz (psql.1.gz) in auto mode
+Setting up postgresql-common (278) ...
+Creating config file /etc/postgresql-common/createcluster.conf with new version
+Building PostgreSQL dictionaries from installed myspell/hunspell packages...
+Removing obsolete dictionary files:
+Created symlink '/etc/systemd/system/multi-user.target.wants/postgresql.service' → '/usr/lib/systemd/system/postgresql.service'.
+Setting up postgresql-17 (17.11-0+deb13u1) ...
+Creating new PostgreSQL cluster 17/main ...
+/usr/lib/postgresql/17/bin/initdb -D /var/lib/postgresql/17/main --auth-local peer --auth-host scram-sha-256 --no-instructions
+The files belonging to this database system will be owned by user "postgres".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.UTF-8".
+The default database encoding has accordingly been set to "UTF8".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+fixing permissions on existing directory /var/lib/postgresql/17/main ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default "max_connections" ... 100
+selecting default "shared_buffers" ... 128MB
+selecting default time zone ... America/New_York
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+Setting up postgresql (17+278) ...
+Processing triggers for man-db (2.13.1-1) ...
+Processing triggers for libc-bin (2.41-12+deb13u4) ...
+lessons@debian:~$ lsblk
+NAME   MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+sda      8:0    0   40G  0 disk 
+├─sda1   8:1    0   16M  0 part 
+├─sda2   8:2    0  977M  0 part /boot/efi
+├─sda3   8:3    0   37G  0 part /
+└─sda4   8:4    0  2.1G  0 part [SWAP]
+sdb      8:16   0  7.3G  0 disk 
+└─sdb1   8:17   0  7.3G  0 part /pstgrsql
+sr0     11:0    1 1024M  1 rom  
+lessons@debian:~$ ls
+dagestan
+lessons@debian:~$ cd
+lessons@debian:~$ ls
+dagestan
+lessons@debian:~$ cd ..
+lessons@debian:/home$ ls
+lessons
+lessons@debian:/home$ cd ..
+lessons@debian:/$ ls
+bin  boot  dev  etc  home  lib  lost+found  media  mnt  opt  proc  pstgrsql  root  run  sbin  srv  sys  tmp  usr  var
+lessons@debian:/$ cd pstgrsql/
+lessons@debian:/pstgrsql$ sudo -u postgres psql
+psql (17.11 (Debian 17.11-0+deb13u1))
+Type "help" for help.
+
+postgres=# show data_directory
+postgres-# ;
+       data_directory        
+-----------------------------
+ /var/lib/postgresql/17/main
+(1 row)
+
+postgres=# /q
+postgres-# \q
+lessons@debian:/pstgrsql$ systemctl status postgresql
+● postgresql.service - PostgreSQL RDBMS
+     Loaded: loaded (/usr/lib/systemd/system/postgresql.service; enabled; preset: enabled)
+     Active: active (exited) since Wed 2026-11-18 10:52:46 EST; 4min 14s ago
+ Invocation: 7fef71f2e02e4626b73a3950ffc0fc84
+   Main PID: 2425 (code=exited, status=0/SUCCESS)
+   Mem peak: 1.7M
+        CPU: 1ms
+lessons@debian:/pstgrsql$ systemctl stop postgresql
+Failed to execute /usr/bin/pkttyagent: No such file or directory
+Failed to stop postgresql.service: Access denied
+See system logs and 'systemctl status postgresql.service' for details.
+lessons@debian:/pstgrsql$ sudo systemctl stop postgresql
+lessons@debian:/pstgrsql$ systemctl status postgresql
+○ postgresql.service - PostgreSQL RDBMS
+     Loaded: loaded (/usr/lib/systemd/system/postgresql.service; enabled; preset: enabled)
+     Active: inactive (dead) since Wed 2026-11-18 10:57:33 EST; 2s ago
+   Duration: 4min 46.404s
+ Invocation: 7fef71f2e02e4626b73a3950ffc0fc84
+   Main PID: 2425 (code=exited, status=0/SUCCESS)
+lessons@debian:/pstgrsql$ apt install rsync
+Error: Could not open lock file /var/lib/dpkg/lock-frontend - open (13: Permission denied)
+Error: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), are you root?
+lessons@debian:/pstgrsql$ sudo apt install rsync
+Installing:                     
+  rsync
+
+Suggested packages:
+  python3-braceexpand
+
+Summary:
+  Upgrading: 0, Installing: 1, Removing: 0, Not Upgrading: 0
+  Download size: 480 kB
+  Space needed: 1,042 kB / 34.9 GB available
+
+Get:1 http://security.debian.org/debian-security trixie-security/main arm64 rsync arm64 3.5.0+ds1-0+deb13u1 [480 kB]
+Fetched 480 kB in 3s (174 kB/s)
+Selecting previously unselected package rsync.
+(Reading database ... 43143 files and directories currently installed.)
+Preparing to unpack .../rsync_3.5.0+ds1-0+deb13u1_arm64.deb ...
+Unpacking rsync (3.5.0+ds1-0+deb13u1) ...
+Setting up rsync (3.5.0+ds1-0+deb13u1) ...
+rsync.service is a disabled or a static unit, not starting it.
+Processing triggers for man-db (2.13.1-1) ...
+lessons@debian:/pstgrsql$ rsync -av /var/lib/postgresql/17/ /pstgrsql/
+sending incremental file list
+rsync: [sender] opendir "/var/lib/postgresql/17/main" failed: Permission denied (13)
+rsync: [generator] failed to set times on "/pstgrsql/.": Operation not permitted (1)
+rsync: [generator] recv_generator: mkdir "/pstgrsql/main" failed: Permission denied (13)
+*** Skipping any contents from this failed directory ***
+./
+main/
+
+sent 112 bytes  received 23 bytes  270.00 bytes/sec
+total size is 0  speedup is 0.00
+rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1394) [sender=3.5.0]
+lessons@debian:/pstgrsql$ sudo rsync -av /var/lib/postgresql/17/ /pstgrsql/
+sending incremental file list
+./
+main/
+main/PG_VERSION
+main/postgresql.auto.conf
+main/postmaster.opts
+main/base/
+main/base/1/
+main/base/1/112
+main/base/1/113
+main/base/1/1247
+main/base/1/1247_fsm
+main/base/1/1247_vm
+main/base/1/1249
+main/base/1/1249_fsm
+main/base/1/1249_vm
+main/base/1/1255
+main/base/1/1255_fsm
+main/base/1/1255_vm
+main/base/1/1259
+main/base/1/1259_fsm
+main/base/1/1259_vm
+main/base/1/13466
+main/base/1/13466_fsm
+main/base/1/13466_vm
+main/base/1/13469
+main/base/1/13470
+main/base/1/13471
+main/base/1/13471_fsm
+main/base/1/13471_vm
+main/base/1/13474
+main/base/1/13475
+main/base/1/13476
+main/base/1/13476_fsm
+main/base/1/13476_vm
+main/base/1/13479
+main/base/1/13480
+main/base/1/13481
+main/base/1/13481_fsm
+main/base/1/13481_vm
+main/base/1/13484
+main/base/1/13485
+main/base/1/1417
+main/base/1/1418
+main/base/1/174
+main/base/1/175
+main/base/1/2187
+main/base/1/2224
+main/base/1/2228
+main/base/1/2328
+main/base/1/2336
+main/base/1/2337
+main/base/1/2579
+main/base/1/2600
+main/base/1/2600_fsm
+main/base/1/2600_vm
+main/base/1/2601
+main/base/1/2601_fsm
+main/base/1/2601_vm
+main/base/1/2602
+main/base/1/2602_fsm
+main/base/1/2602_vm
+main/base/1/2603
+main/base/1/2603_fsm
+main/base/1/2603_vm
+main/base/1/2604
+main/base/1/2605
+main/base/1/2605_fsm
+main/base/1/2605_vm
+main/base/1/2606
+main/base/1/2606_fsm
+main/base/1/2606_vm
+main/base/1/2607
+main/base/1/2607_fsm
+main/base/1/2607_vm
+main/base/1/2608
+main/base/1/2608_fsm
+main/base/1/2608_vm
+main/base/1/2609
+main/base/1/2609_fsm
+main/base/1/2609_vm
+main/base/1/2610
+main/base/1/2610_fsm
+main/base/1/2610_vm
+main/base/1/2611
+main/base/1/2612
+main/base/1/2612_fsm
+main/base/1/2612_vm
+main/base/1/2613
+main/base/1/2615
+main/base/1/2615_fsm
+main/base/1/2615_vm
+main/base/1/2616
+main/base/1/2616_fsm
+main/base/1/2616_vm
+main/base/1/2617
+main/base/1/2617_fsm
+main/base/1/2617_vm
+main/base/1/2618
+main/base/1/2618_fsm
+main/base/1/2618_vm
+main/base/1/2619
+main/base/1/2619_fsm
+main/base/1/2619_vm
+main/base/1/2620
+main/base/1/2650
+main/base/1/2651
+main/base/1/2652
+main/base/1/2653
+main/base/1/2654
+main/base/1/2655
+main/base/1/2656
+main/base/1/2657
+main/base/1/2658
+main/base/1/2659
+main/base/1/2660
+main/base/1/2661
+main/base/1/2662
+main/base/1/2663
+main/base/1/2664
+main/base/1/2665
+main/base/1/2666
+main/base/1/2667
+main/base/1/2668
+main/base/1/2669
+main/base/1/2670
+main/base/1/2673
+main/base/1/2674
+main/base/1/2675
+main/base/1/2678
+main/base/1/2679
+main/base/1/2680
+main/base/1/2681
+main/base/1/2682
+main/base/1/2683
+main/base/1/2684
+main/base/1/2685
+main/base/1/2686
+main/base/1/2687
+main/base/1/2688
+main/base/1/2689
+main/base/1/2690
+main/base/1/2691
+main/base/1/2692
+main/base/1/2693
+main/base/1/2696
+main/base/1/2699
+main/base/1/2701
+main/base/1/2702
+main/base/1/2703
+main/base/1/2704
+main/base/1/2753
+main/base/1/2753_fsm
+main/base/1/2753_vm
+main/base/1/2754
+main/base/1/2755
+main/base/1/2756
+main/base/1/2757
+main/base/1/2830
+main/base/1/2831
+main/base/1/2832
+main/base/1/2833
+main/base/1/2834
+main/base/1/2835
+main/base/1/2836
+main/base/1/2836_fsm
+main/base/1/2836_vm
+main/base/1/2837
+main/base/1/2838
+main/base/1/2838_fsm
+main/base/1/2838_vm
+main/base/1/2839
+main/base/1/2840
+main/base/1/2840_fsm
+main/base/1/2840_vm
+main/base/1/2841
+main/base/1/2995
+main/base/1/2996
+main/base/1/3079
+main/base/1/3079_fsm
+main/base/1/3079_vm
+main/base/1/3080
+main/base/1/3081
+main/base/1/3085
+main/base/1/3118
+main/base/1/3119
+main/base/1/3164
+main/base/1/3256
+main/base/1/3257
+main/base/1/3258
+main/base/1/3350
+main/base/1/3351
+main/base/1/3379
+main/base/1/3380
+main/base/1/3381
+main/base/1/3394
+main/base/1/3394_fsm
+main/base/1/3394_vm
+main/base/1/3395
+main/base/1/3429
+main/base/1/3430
+main/base/1/3431
+main/base/1/3433
+main/base/1/3439
+main/base/1/3440
+main/base/1/3455
+main/base/1/3456
+main/base/1/3456_fsm
+main/base/1/3456_vm
+main/base/1/3466
+main/base/1/3467
+main/base/1/3468
+main/base/1/3501
+main/base/1/3502
+main/base/1/3503
+main/base/1/3534
+main/base/1/3541
+main/base/1/3541_fsm
+main/base/1/3541_vm
+main/base/1/3542
+main/base/1/3574
+main/base/1/3575
+main/base/1/3576
+main/base/1/3596
+main/base/1/3597
+main/base/1/3598
+main/base/1/3599
+main/base/1/3600
+main/base/1/3600_fsm
+main/base/1/3600_vm
+main/base/1/3601
+main/base/1/3601_fsm
+main/base/1/3601_vm
+main/base/1/3602
+main/base/1/3602_fsm
+main/base/1/3602_vm
+main/base/1/3603
+main/base/1/3603_fsm
+main/base/1/3603_vm
+main/base/1/3604
+main/base/1/3605
+main/base/1/3606
+main/base/1/3607
+main/base/1/3608
+main/base/1/3609
+main/base/1/3712
+main/base/1/3764
+main/base/1/3764_fsm
+main/base/1/3764_vm
+main/base/1/3766
+main/base/1/3767
+main/base/1/3997
+main/base/1/4143
+main/base/1/4144
+main/base/1/4145
+main/base/1/4146
+main/base/1/4147
+main/base/1/4148
+main/base/1/4149
+main/base/1/4150
+main/base/1/4151
+main/base/1/4152
+main/base/1/4153
+main/base/1/4154
+main/base/1/4155
+main/base/1/4156
+main/base/1/4157
+main/base/1/4158
+main/base/1/4159
+main/base/1/4160
+main/base/1/4163
+main/base/1/4164
+main/base/1/4165
+main/base/1/4166
+main/base/1/4167
+main/base/1/4168
+main/base/1/4169
+main/base/1/4170
+main/base/1/4171
+main/base/1/4172
+main/base/1/4173
+main/base/1/4174
+main/base/1/5002
+main/base/1/548
+main/base/1/549
+main/base/1/6102
+main/base/1/6104
+main/base/1/6106
+main/base/1/6110
+main/base/1/6111
+main/base/1/6112
+main/base/1/6113
+main/base/1/6116
+main/base/1/6117
+main/base/1/6175
+main/base/1/6176
+main/base/1/6228
+main/base/1/6229
+main/base/1/6237
+main/base/1/6238
+main/base/1/6239
+main/base/1/826
+main/base/1/827
+main/base/1/828
+main/base/1/PG_VERSION
+main/base/1/pg_filenode.map
+main/base/1/pg_internal.init
+main/base/4/
+main/base/4/112
+main/base/4/113
+main/base/4/1247
+main/base/4/1247_fsm
+main/base/4/1247_vm
+main/base/4/1249
+main/base/4/1249_fsm
+main/base/4/1249_vm
+main/base/4/1255
+main/base/4/1255_fsm
+main/base/4/1255_vm
+main/base/4/1259
+main/base/4/1259_fsm
+main/base/4/1259_vm
+main/base/4/13466
+main/base/4/13466_fsm
+main/base/4/13466_vm
+main/base/4/13469
+main/base/4/13470
+main/base/4/13471
+main/base/4/13471_fsm
+main/base/4/13471_vm
+main/base/4/13474
+main/base/4/13475
+main/base/4/13476
+main/base/4/13476_fsm
+main/base/4/13476_vm
+main/base/4/13479
+main/base/4/13480
+main/base/4/13481
+main/base/4/13481_fsm
+main/base/4/13481_vm
+main/base/4/13484
+main/base/4/13485
+main/base/4/1417
+main/base/4/1418
+main/base/4/174
+main/base/4/175
+main/base/4/2187
+main/base/4/2224
+main/base/4/2228
+main/base/4/2328
+main/base/4/2336
+main/base/4/2337
+main/base/4/2579
+main/base/4/2600
+main/base/4/2600_fsm
+main/base/4/2600_vm
+main/base/4/2601
+main/base/4/2601_fsm
+main/base/4/2601_vm
+main/base/4/2602
+main/base/4/2602_fsm
+main/base/4/2602_vm
+main/base/4/2603
+main/base/4/2603_fsm
+main/base/4/2603_vm
+main/base/4/2604
+main/base/4/2605
+main/base/4/2605_fsm
+main/base/4/2605_vm
+main/base/4/2606
+main/base/4/2606_fsm
+main/base/4/2606_vm
+main/base/4/2607
+main/base/4/2607_fsm
+main/base/4/2607_vm
+main/base/4/2608
+main/base/4/2608_fsm
+main/base/4/2608_vm
+main/base/4/2609
+main/base/4/2609_fsm
+main/base/4/2609_vm
+main/base/4/2610
+main/base/4/2610_fsm
+main/base/4/2610_vm
+main/base/4/2611
+main/base/4/2612
+main/base/4/2612_fsm
+main/base/4/2612_vm
+main/base/4/2613
+main/base/4/2615
+main/base/4/2615_fsm
+main/base/4/2615_vm
+main/base/4/2616
+main/base/4/2616_fsm
+main/base/4/2616_vm
+main/base/4/2617
+main/base/4/2617_fsm
+main/base/4/2617_vm
+main/base/4/2618
+main/base/4/2618_fsm
+main/base/4/2618_vm
+main/base/4/2619
+main/base/4/2619_fsm
+main/base/4/2619_vm
+main/base/4/2620
+main/base/4/2650
+main/base/4/2651
+main/base/4/2652
+main/base/4/2653
+main/base/4/2654
+main/base/4/2655
+main/base/4/2656
+main/base/4/2657
+main/base/4/2658
+main/base/4/2659
+main/base/4/2660
+main/base/4/2661
+main/base/4/2662
+main/base/4/2663
+main/base/4/2664
+main/base/4/2665
+main/base/4/2666
+main/base/4/2667
+main/base/4/2668
+main/base/4/2669
+main/base/4/2670
+main/base/4/2673
+main/base/4/2674
+main/base/4/2675
+main/base/4/2678
+main/base/4/2679
+main/base/4/2680
+main/base/4/2681
+main/base/4/2682
+main/base/4/2683
+main/base/4/2684
+main/base/4/2685
+main/base/4/2686
+main/base/4/2687
+main/base/4/2688
+main/base/4/2689
+main/base/4/2690
+main/base/4/2691
+main/base/4/2692
+main/base/4/2693
+main/base/4/2696
+main/base/4/2699
+main/base/4/2701
+main/base/4/2702
+main/base/4/2703
+main/base/4/2704
+main/base/4/2753
+main/base/4/2753_fsm
+main/base/4/2753_vm
+main/base/4/2754
+main/base/4/2755
+main/base/4/2756
+main/base/4/2757
+main/base/4/2830
+main/base/4/2831
+main/base/4/2832
+main/base/4/2833
+main/base/4/2834
+main/base/4/2835
+main/base/4/2836
+main/base/4/2836_fsm
+main/base/4/2836_vm
+main/base/4/2837
+main/base/4/2838
+main/base/4/2838_fsm
+main/base/4/2838_vm
+main/base/4/2839
+main/base/4/2840
+main/base/4/2840_fsm
+main/base/4/2840_vm
+main/base/4/2841
+main/base/4/2995
+main/base/4/2996
+main/base/4/3079
+main/base/4/3079_fsm
+main/base/4/3079_vm
+main/base/4/3080
+main/base/4/3081
+main/base/4/3085
+main/base/4/3118
+main/base/4/3119
+main/base/4/3164
+main/base/4/3256
+main/base/4/3257
+main/base/4/3258
+main/base/4/3350
+main/base/4/3351
+main/base/4/3379
+main/base/4/3380
+main/base/4/3381
+main/base/4/3394
+main/base/4/3394_fsm
+main/base/4/3394_vm
+main/base/4/3395
+main/base/4/3429
+main/base/4/3430
+main/base/4/3431
+main/base/4/3433
+main/base/4/3439
+main/base/4/3440
+main/base/4/3455
+main/base/4/3456
+main/base/4/3456_fsm
+main/base/4/3456_vm
+main/base/4/3466
+main/base/4/3467
+main/base/4/3468
+main/base/4/3501
+main/base/4/3502
+main/base/4/3503
+main/base/4/3534
+main/base/4/3541
+main/base/4/3541_fsm
+main/base/4/3541_vm
+main/base/4/3542
+main/base/4/3574
+main/base/4/3575
+main/base/4/3576
+main/base/4/3596
+main/base/4/3597
+main/base/4/3598
+main/base/4/3599
+main/base/4/3600
+main/base/4/3600_fsm
+main/base/4/3600_vm
+main/base/4/3601
+main/base/4/3601_fsm
+main/base/4/3601_vm
+main/base/4/3602
+main/base/4/3602_fsm
+main/base/4/3602_vm
+main/base/4/3603
+main/base/4/3603_fsm
+main/base/4/3603_vm
+main/base/4/3604
+main/base/4/3605
+main/base/4/3606
+main/base/4/3607
+main/base/4/3608
+main/base/4/3609
+main/base/4/3712
+main/base/4/3764
+main/base/4/3764_fsm
+main/base/4/3764_vm
+main/base/4/3766
+main/base/4/3767
+main/base/4/3997
+main/base/4/4143
+main/base/4/4144
+main/base/4/4145
+main/base/4/4146
+main/base/4/4147
+main/base/4/4148
+main/base/4/4149
+main/base/4/4150
+main/base/4/4151
+main/base/4/4152
+main/base/4/4153
+main/base/4/4154
+main/base/4/4155
+main/base/4/4156
+main/base/4/4157
+main/base/4/4158
+main/base/4/4159
+main/base/4/4160
+main/base/4/4163
+main/base/4/4164
+main/base/4/4165
+main/base/4/4166
+main/base/4/4167
+main/base/4/4168
+main/base/4/4169
+main/base/4/4170
+main/base/4/4171
+main/base/4/4172
+main/base/4/4173
+main/base/4/4174
+main/base/4/5002
+main/base/4/548
+main/base/4/549
+main/base/4/6102
+main/base/4/6104
+main/base/4/6106
+main/base/4/6110
+main/base/4/6111
+main/base/4/6112
+main/base/4/6113
+main/base/4/6116
+main/base/4/6117
+main/base/4/6175
+main/base/4/6176
+main/base/4/6228
+main/base/4/6229
+main/base/4/6237
+main/base/4/6238
+main/base/4/6239
+main/base/4/826
+main/base/4/827
+main/base/4/828
+main/base/4/PG_VERSION
+main/base/4/pg_filenode.map
+main/base/5/
+main/base/5/112
+main/base/5/113
+main/base/5/1247
+main/base/5/1247_fsm
+main/base/5/1247_vm
+main/base/5/1249
+main/base/5/1249_fsm
+main/base/5/1249_vm
+main/base/5/1255
+main/base/5/1255_fsm
+main/base/5/1255_vm
+main/base/5/1259
+main/base/5/1259_fsm
+main/base/5/1259_vm
+main/base/5/13466
+main/base/5/13466_fsm
+main/base/5/13466_vm
+main/base/5/13469
+main/base/5/13470
+main/base/5/13471
+main/base/5/13471_fsm
+main/base/5/13471_vm
+main/base/5/13474
+main/base/5/13475
+main/base/5/13476
+main/base/5/13476_fsm
+main/base/5/13476_vm
+main/base/5/13479
+main/base/5/13480
+main/base/5/13481
+main/base/5/13481_fsm
+main/base/5/13481_vm
+main/base/5/13484
+main/base/5/13485
+main/base/5/1417
+main/base/5/1418
+main/base/5/174
+main/base/5/175
+main/base/5/2187
+main/base/5/2224
+main/base/5/2228
+main/base/5/2328
+main/base/5/2336
+main/base/5/2337
+main/base/5/2579
+main/base/5/2600
+main/base/5/2600_fsm
+main/base/5/2600_vm
+main/base/5/2601
+main/base/5/2601_fsm
+main/base/5/2601_vm
+main/base/5/2602
+main/base/5/2602_fsm
+main/base/5/2602_vm
+main/base/5/2603
+main/base/5/2603_fsm
+main/base/5/2603_vm
+main/base/5/2604
+main/base/5/2605
+main/base/5/2605_fsm
+main/base/5/2605_vm
+main/base/5/2606
+main/base/5/2606_fsm
+main/base/5/2606_vm
+main/base/5/2607
+main/base/5/2607_fsm
+main/base/5/2607_vm
+main/base/5/2608
+main/base/5/2608_fsm
+main/base/5/2608_vm
+main/base/5/2609
+main/base/5/2609_fsm
+main/base/5/2609_vm
+main/base/5/2610
+main/base/5/2610_fsm
+main/base/5/2610_vm
+main/base/5/2611
+main/base/5/2612
+main/base/5/2612_fsm
+main/base/5/2612_vm
+main/base/5/2613
+main/base/5/2615
+main/base/5/2615_fsm
+main/base/5/2615_vm
+main/base/5/2616
+main/base/5/2616_fsm
+main/base/5/2616_vm
+main/base/5/2617
+main/base/5/2617_fsm
+main/base/5/2617_vm
+main/base/5/2618
+main/base/5/2618_fsm
+main/base/5/2618_vm
+main/base/5/2619
+main/base/5/2619_fsm
+main/base/5/2619_vm
+main/base/5/2620
+main/base/5/2650
+main/base/5/2651
+main/base/5/2652
+main/base/5/2653
+main/base/5/2654
+main/base/5/2655
+main/base/5/2656
+main/base/5/2657
+main/base/5/2658
+main/base/5/2659
+main/base/5/2660
+main/base/5/2661
+main/base/5/2662
+main/base/5/2663
+main/base/5/2664
+main/base/5/2665
+main/base/5/2666
+main/base/5/2667
+main/base/5/2668
+main/base/5/2669
+main/base/5/2670
+main/base/5/2673
+main/base/5/2674
+main/base/5/2675
+main/base/5/2678
+main/base/5/2679
+main/base/5/2680
+main/base/5/2681
+main/base/5/2682
+main/base/5/2683
+main/base/5/2684
+main/base/5/2685
+main/base/5/2686
+main/base/5/2687
+main/base/5/2688
+main/base/5/2689
+main/base/5/2690
+main/base/5/2691
+main/base/5/2692
+main/base/5/2693
+main/base/5/2696
+main/base/5/2699
+main/base/5/2701
+main/base/5/2702
+main/base/5/2703
+main/base/5/2704
+main/base/5/2753
+main/base/5/2753_fsm
+main/base/5/2753_vm
+main/base/5/2754
+main/base/5/2755
+main/base/5/2756
+main/base/5/2757
+main/base/5/2830
+main/base/5/2831
+main/base/5/2832
+main/base/5/2833
+main/base/5/2834
+main/base/5/2835
+main/base/5/2836
+main/base/5/2836_fsm
+main/base/5/2836_vm
+main/base/5/2837
+main/base/5/2838
+main/base/5/2838_fsm
+main/base/5/2838_vm
+main/base/5/2839
+main/base/5/2840
+main/base/5/2840_fsm
+main/base/5/2840_vm
+main/base/5/2841
+main/base/5/2995
+main/base/5/2996
+main/base/5/3079
+main/base/5/3079_fsm
+main/base/5/3079_vm
+main/base/5/3080
+main/base/5/3081
+main/base/5/3085
+main/base/5/3118
+main/base/5/3119
+main/base/5/3164
+main/base/5/3256
+main/base/5/3257
+main/base/5/3258
+main/base/5/3350
+main/base/5/3351
+main/base/5/3379
+main/base/5/3380
+main/base/5/3381
+main/base/5/3394
+main/base/5/3394_fsm
+main/base/5/3394_vm
+main/base/5/3395
+main/base/5/3429
+main/base/5/3430
+main/base/5/3431
+main/base/5/3433
+main/base/5/3439
+main/base/5/3440
+main/base/5/3455
+main/base/5/3456
+main/base/5/3456_fsm
+main/base/5/3456_vm
+main/base/5/3466
+main/base/5/3467
+main/base/5/3468
+main/base/5/3501
+main/base/5/3502
+main/base/5/3503
+main/base/5/3534
+main/base/5/3541
+main/base/5/3541_fsm
+main/base/5/3541_vm
+main/base/5/3542
+main/base/5/3574
+main/base/5/3575
+main/base/5/3576
+main/base/5/3596
+main/base/5/3597
+main/base/5/3598
+main/base/5/3599
+main/base/5/3600
+main/base/5/3600_fsm
+main/base/5/3600_vm
+main/base/5/3601
+main/base/5/3601_fsm
+main/base/5/3601_vm
+main/base/5/3602
+main/base/5/3602_fsm
+main/base/5/3602_vm
+main/base/5/3603
+main/base/5/3603_fsm
+main/base/5/3603_vm
+main/base/5/3604
+main/base/5/3605
+main/base/5/3606
+main/base/5/3607
+main/base/5/3608
+main/base/5/3609
+main/base/5/3712
+main/base/5/3764
+main/base/5/3764_fsm
+main/base/5/3764_vm
+main/base/5/3766
+main/base/5/3767
+main/base/5/3997
+main/base/5/4143
+main/base/5/4144
+main/base/5/4145
+main/base/5/4146
+main/base/5/4147
+main/base/5/4148
+main/base/5/4149
+main/base/5/4150
+main/base/5/4151
+main/base/5/4152
+main/base/5/4153
+main/base/5/4154
+main/base/5/4155
+main/base/5/4156
+main/base/5/4157
+main/base/5/4158
+main/base/5/4159
+main/base/5/4160
+main/base/5/4163
+main/base/5/4164
+main/base/5/4165
+main/base/5/4166
+main/base/5/4167
+main/base/5/4168
+main/base/5/4169
+main/base/5/4170
+main/base/5/4171
+main/base/5/4172
+main/base/5/4173
+main/base/5/4174
+main/base/5/5002
+main/base/5/548
+main/base/5/549
+main/base/5/6102
+main/base/5/6104
+main/base/5/6106
+main/base/5/6110
+main/base/5/6111
+main/base/5/6112
+main/base/5/6113
+main/base/5/6116
+main/base/5/6117
+main/base/5/6175
+main/base/5/6176
+main/base/5/6228
+main/base/5/6229
+main/base/5/6237
+main/base/5/6238
+main/base/5/6239
+main/base/5/826
+main/base/5/827
+main/base/5/828
+main/base/5/PG_VERSION
+main/base/5/pg_filenode.map
+main/base/5/pg_internal.init
+main/global/
+main/global/1213
+main/global/1213_fsm
+main/global/1213_vm
+main/global/1214
+main/global/1232
+main/global/1233
+main/global/1260
+main/global/1260_fsm
+main/global/1260_vm
+main/global/1261
+main/global/1261_fsm
+main/global/1261_vm
+main/global/1262
+main/global/1262_fsm
+main/global/1262_vm
+main/global/2396
+main/global/2396_fsm
+main/global/2396_vm
+main/global/2397
+main/global/2671
+main/global/2672
+main/global/2676
+main/global/2677
+main/global/2694
+main/global/2695
+main/global/2697
+main/global/2698
+main/global/2846
+main/global/2847
+main/global/2964
+main/global/2965
+main/global/2966
+main/global/2967
+main/global/3592
+main/global/3593
+main/global/4060
+main/global/4061
+main/global/4175
+main/global/4176
+main/global/4177
+main/global/4178
+main/global/4181
+main/global/4182
+main/global/4183
+main/global/4184
+main/global/4185
+main/global/4186
+main/global/6000
+main/global/6001
+main/global/6002
+main/global/6100
+main/global/6114
+main/global/6115
+main/global/6243
+main/global/6244
+main/global/6245
+main/global/6246
+main/global/6247
+main/global/6302
+main/global/6303
+main/global/pg_control
+main/global/pg_filenode.map
+main/global/pg_internal.init
+main/pg_commit_ts/
+main/pg_dynshmem/
+main/pg_logical/
+main/pg_logical/replorigin_checkpoint
+main/pg_logical/mappings/
+main/pg_logical/snapshots/
+main/pg_multixact/
+main/pg_multixact/members/
+main/pg_multixact/members/0000
+main/pg_multixact/offsets/
+main/pg_multixact/offsets/0000
+main/pg_notify/
+main/pg_replslot/
+main/pg_serial/
+main/pg_snapshots/
+main/pg_stat/
+main/pg_stat/pgstat.stat
+main/pg_stat_tmp/
+main/pg_subtrans/
+main/pg_subtrans/0000
+main/pg_tblspc/
+main/pg_twophase/
+main/pg_wal/
+main/pg_wal/000000010000000000000001
+main/pg_wal/archive_status/
+main/pg_wal/summaries/
+main/pg_xact/
+main/pg_xact/0000
+
+sent 40,510,155 bytes  received 18,574 bytes  81,057,458.00 bytes/sec
+total size is 40,444,991  speedup is 1.00
+lessons@debian:/pstgrsql$ ls
+lost+found  main
+lessons@debian:/pstgrsql$ cd /var/lib/postgresql/17/
+lessons@debian:/var/lib/postgresql/17$ ls
+main
+lessons@debian:/var/lib/postgresql/17$ mv main main.bk
+mv: cannot move 'main' to 'main.bk': Permission denied
+lessons@debian:/var/lib/postgresql/17$ sudo mv main main.bk
+lessons@debian:/var/lib/postgresql/17$ ls
+main.bk
+lessons@debian:/var/lib/postgresql/17$ cd /pstgrsql/
+lessons@debian:/pstgrsql$ ls
+lost+found  main
+lessons@debian:/pstgrsql$ cd /etc/postgresql/17/main/
+lessons@debian:/etc/postgresql/17/main$ ls
+conf.d  environment  pg_ctl.conf  pg_hba.conf  pg_ident.conf  postgresql.conf  start.conf
+lessons@debian:/etc/postgresql/17/main$ vim postgresql.conf 
+lessons@debian:/etc/postgresql/17/main$ sudo vim postgresql.conf 
+lessons@debian:/etc/postgresql/17/main$ systemctl start postgresql
+Failed to execute /usr/bin/pkttyagent: No such file or directory
+Failed to start postgresql.service: Access denied
+See system logs and 'systemctl status postgresql.service' for details.
+lessons@debian:/etc/postgresql/17/main$ sudo systemctl start postgresql
+lessons@debian:/etc/postgresql/17/main$ sudo systemctl status postgresql
+● postgresql.service - PostgreSQL RDBMS
+     Loaded: loaded (/usr/lib/systemd/system/postgresql.service; enabled; preset: enabled)
+     Active: active (exited) since Wed 2026-11-18 11:04:50 EST; 7s ago
+ Invocation: 89ab3cf822e14611868f5b8d283be230
+    Process: 3590 ExecStart=/bin/true (code=exited, status=0/SUCCESS)
+   Main PID: 3590 (code=exited, status=0/SUCCESS)
+   Mem peak: 1.6M
+        CPU: 4ms
+
+Nov 18 11:04:50 debian systemd[1]: Starting postgresql.service - PostgreSQL RDBMS...
+Nov 18 11:04:50 debian systemd[1]: Finished postgresql.service - PostgreSQL RDBMS.
+lessons@debian:/etc/postgresql/17/main$ user -u postgres psql
+-bash: user: command not found
+lessons@debian:/etc/postgresql/17/main$ sudo -u  postgres psql
+psql: error: connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+lessons@debian:/etc/postgresql/17/main$ sudo -u postgres psql
+psql: error: connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+lessons@debian:/etc/postgresql/17/main$ sudo -u postgres psql
+psql: error: connection to server on socket "/var/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+	Is the server running locally and accepting connections on that socket?
+lessons@debian:/etc/postgresql/17/main$ la
+-bash: la: command not found
+lessons@debian:/etc/postgresql/17/main$ ls
+conf.d  environment  pg_ctl.conf  pg_hba.conf  pg_ident.conf  postgresql.conf  start.conf
+lessons@debian:/etc/postgresql/17/main$ sudo vim postgresql.conf 
+lessons@debian:/etc/postgresql/17/main$ sudo systemctl stop postgresql
+lessons@debian:/etc/postgresql/17/main$ sudo systemctl start postgresql
+lessons@debian:/etc/postgresql/17/main$ sudo systemctl status postgresql
+● postgresql.service - PostgreSQL RDBMS
+     Loaded: loaded (/usr/lib/systemd/system/postgresql.service; enabled; preset: enabled)
+     Active: active (exited) since Wed 2026-11-18 11:09:12 EST; 7s ago
+ Invocation: f86d1eaf9fa54d91a7b8e3f885ec58de
+    Process: 3734 ExecStart=/bin/true (code=exited, status=0/SUCCESS)
+   Main PID: 3734 (code=exited, status=0/SUCCESS)
+   Mem peak: 1.7M
+        CPU: 6ms
+
+Nov 18 11:09:12 debian systemd[1]: Starting postgresql.service - PostgreSQL RDBMS...
+Nov 18 11:09:12 debian systemd[1]: Finished postgresql.service - PostgreSQL RDBMS.
+lessons@debian:/etc/postgresql/17/main$ sudo systemctl status postgresql
+● postgresql.service - PostgreSQL RDBMS
+     Loaded: loaded (/usr/lib/systemd/system/postgresql.service; enabled; preset: enabled)
+     Active: active (exited) since Wed 2026-11-18 11:09:12 EST; 15s ago
+ Invocation: f86d1eaf9fa54d91a7b8e3f885ec58de
+    Process: 3734 ExecStart=/bin/true (code=exited, status=0/SUCCESS)
+   Main PID: 3734 (code=exited, status=0/SUCCESS)
+   Mem peak: 1.7M
+        CPU: 6ms
+
+Nov 18 11:09:12 debian systemd[1]: Starting postgresql.service - PostgreSQL RDBMS...
+Nov 18 11:09:12 debian systemd[1]: Finished postgresql.service - PostgreSQL RDBMS.
+lessons@debian:/etc/postgresql/17/main$ sudo -u postgres psql
+psql (17.11 (Debian 17.11-0+deb13u1))
+Type "help" for help.
+
+postgres=# show data_directory;
+ data_directory 
+----------------
+ /pstgrsql/main
+(1 row)
+
+postgres=# \q
+lessons@debian:/etc/postgresql/17/main$ 
